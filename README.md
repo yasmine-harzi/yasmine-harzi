@@ -18,7 +18,7 @@
 | Projet | Description | Stack |
 |---|---|---|
 | [**Wassalni**](https://github.com/yasmine-harzi/wassalni) | Plateforme de suivi des livraisons avec 4 rôles (admin, vendeur, client, coursier) | Angular · FastAPI · MySQL |
-| [**Wassalni JEE**](https://github.com/yasmine-harzi/jee) | Application web de gestion des colis en architecture MVC | Java EE · JSP · JPA · MySQL |
+| [**Wassalni JEE**](https://github.com/yasmine-harzi/wassalni-jee) | Application web de gestion des colis en architecture MVC | Java EE · JSP · JPA · MySQL |
 | [**HealthX**](https://github.com/yasmine-harzi/healthx) | Application de santé connectée : suivi des constantes vitales en temps réel | React · Node.js · PostgreSQL · Prisma · Socket.IO |
 
 ## 🤝 Engagement
