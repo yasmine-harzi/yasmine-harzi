@@ -1,16 +1,16 @@
 # Bonjour, je suis Yasmine Harzi 👋
 
-🎓 Étudiante en **Bachelor 3 IA & Data** à l'**EPSI Lyon** · Licence en Sciences Informatiques (ISTIC, Tunis)
-💼 Je recherche un **stage de 6 mois en développement Java / backend** à partir de janvier–février 2027 (Lyon)
-🌍 Français · English · العربية
+🎓 Étudiante en **Bachelor 3 IA & Data** à l'**EPSI Lyon** · Licence en Sciences Informatiques (ISTIC, Tunis)  
+💼 Je recherche un **stage de 6 mois en développement Java / backend** à partir de janvier–février 2027 (Lyon)  
+🌍 Français · English · العربية  
 
 ## 🛠️ Compétences
 
 **Backend :** Java, Java EE (Servlets, JSP, JPA), API REST, Node.js / Express, FastAPI
-**Frontend :** Angular, React, TypeScript, JavaScript, HTML / CSS / Bootstrap
-**Bases de données :** MySQL, PostgreSQL, SQL, Prisma
-**Data & IA :** Python, Machine Learning, OpenCV, LLM, ETL
-**Outils :** Git / GitHub, Docker, Linux, Postman, Agile / Scrum
+**Frontend :** Angular, React, TypeScript, JavaScript, HTML / CSS / Bootstrap  
+**Bases de données :** MySQL, PostgreSQL, SQL, Prisma  
+**Data & IA :** Python, Machine Learning, OpenCV, LLM, ETL  
+**Outils :** Git / GitHub, Docker, Linux, Postman, Agile / Scrum  
 **En cours d'apprentissage :** Spring Boot, JUnit, Maven
 
 ## 📌 Projets
