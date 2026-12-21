@@ -17,7 +17,7 @@
 
 | Projet | Description | Stack |
 |---|---|---|
-| [**StageTrack API**](https://github.com/yasmine-harzi/stagetrack-api) | API REST de suivi des offres de stage et des candidatures, workflow de statuts, 23 tests, CI | Java 17 · Spring Boot · JPA · PostgreSQL · JUnit · Docker |
+| [**StageTrack**](https://github.com/yasmine-harzi/stagetrack) | Application full-stack de suivi des stages et candidatures : API REST, workflow de statuts, tableau de bord recruteur, 23 tests, CI | Java 17 · Spring Boot · JPA · PostgreSQL · JUnit · Angular · Docker |
 | [**Wassalni**](https://github.com/yasmine-harzi/wassalni) | Plateforme de suivi des livraisons avec 4 rôles (admin, vendeur, client, coursier) | Angular · FastAPI · MySQL |
 | [**Wassalni JEE**](https://github.com/yasmine-harzi/wassalni-jee) | Application web de gestion des colis en architecture MVC | Java EE · JSP · JPA · MySQL |
 | [**HealthX**](https://github.com/yasmine-harzi/healthx) | Application de santé connectée : suivi des constantes vitales en temps réel | React · Node.js · PostgreSQL · Prisma · Socket.IO |
