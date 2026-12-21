@@ -6,17 +6,18 @@
 
 ## 🛠️ Compétences
 
-**Backend :** Java, Java EE (Servlets, JSP, JPA), API REST, Node.js / Express, FastAPI
+**Backend :** Java, Spring Boot, Java EE (Servlets, JSP, JPA), API REST, Node.js / Express, FastAPI
 **Frontend :** Angular, React, TypeScript, JavaScript, HTML / CSS / Bootstrap  
 **Bases de données :** MySQL, PostgreSQL, SQL, Prisma  
 **Data & IA :** Python, Machine Learning, OpenCV, LLM, ETL  
 **Outils :** Git / GitHub, Docker, Linux, Postman, Agile / Scrum  
-**En cours d'apprentissage :** Spring Boot, JUnit, Maven
+**Backend Java avancé :** Spring Boot, Spring Data JPA, JUnit 5, Mockito, Maven
 
 ## 📌 Projets
 
 | Projet | Description | Stack |
 |---|---|---|
+| [**StageTrack API**](https://github.com/yasmine-harzi/stagetrack-api) | API REST de suivi des offres de stage et des candidatures, workflow de statuts, 23 tests, CI | Java 17 · Spring Boot · JPA · PostgreSQL · JUnit · Docker |
 | [**Wassalni**](https://github.com/yasmine-harzi/wassalni) | Plateforme de suivi des livraisons avec 4 rôles (admin, vendeur, client, coursier) | Angular · FastAPI · MySQL |
 | [**Wassalni JEE**](https://github.com/yasmine-harzi/wassalni-jee) | Application web de gestion des colis en architecture MVC | Java EE · JSP · JPA · MySQL |
 | [**HealthX**](https://github.com/yasmine-harzi/healthx) | Application de santé connectée : suivi des constantes vitales en temps réel | React · Node.js · PostgreSQL · Prisma · Socket.IO |
