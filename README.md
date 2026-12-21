@@ -6,7 +6,7 @@
 
 ## 🛠️ Compétences
 
-**Backend :** Java, Spring Boot, Java EE (Servlets, JSP, JPA), API REST, Node.js / Express, FastAPI
+**Backend :** Java, Spring Boot, Java EE (Servlets, JSP, JPA), API REST, Node.js / Express, FastAPI  
 **Frontend :** Angular, React, TypeScript, JavaScript, HTML / CSS / Bootstrap  
 **Bases de données :** MySQL, PostgreSQL, SQL, Prisma  
 **Data & IA :** Python, Machine Learning, OpenCV, LLM, ETL  
